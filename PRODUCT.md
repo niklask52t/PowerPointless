@@ -45,10 +45,10 @@ Entwickler-Werkzeuge gehören zum Projekt und müssen weiter funktionieren: `pre
 
 ## Evidence on Hand
 
-- `data/decks-classic.js` (23 Decks), `data/decks-pro.js` (10), `data/decks-chaos.js` (11) — echte, fertige Inhalte, keine Platzhalter.
+- `data/decks-classic.js` (12 Decks), `data/decks-pro.js` (10), `data/decks-chaos.js` (10), `data/decks-sharp.js` (12) — echte, fertige Inhalte, keine Platzhalter.
 - `data/meta.js` — Registry mit 8 Kategorien (je Emoji, Titel, Beschreibung, Farbe) und 33 Tags (je Emoji, Label).
-- `assets/flickr/` (80 CC-Bilder), `assets/karaoke/{diet,startup,delfine}/` (Bilder aus PPT-Karaoke-Vorlagen), `assets/fonts/` (Anton, Inter, lokal).
-- `CHANGELOG.md` dokumentiert fünf Versionen Produktgeschichte.
+- `assets/flickr/` (57 CC-Bilder), `assets/fonts/` (Anton, Inter, lokal).
+- `CHANGELOG.md` dokumentiert neun Versionen Produktgeschichte.
 - **Nicht vorhanden und nicht zu erfinden:** Nutzerzahlen, Bewertungen, Spielstände, Accounts, Mehrspieler-Backend, Analytics. Das Spiel kennt keine Nutzer und speichert nichts.
 
 ## Product Principles
