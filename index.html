@@ -8,79 +8,164 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+
+  <!-- Icon-Bibliothek: ein Strich, eine Stärke, überall dieselbe. -->
+  <svg class="icon-defs" aria-hidden="true" focusable="false">
+    <symbol id="i-search" viewBox="0 0 20 20">
+      <circle cx="9" cy="9" r="5.5" /><path d="M13 13l4 4" />
+    </symbol>
+    <symbol id="i-draw" viewBox="0 0 20 20">
+      <rect x="3" y="3" width="14" height="14" rx="1.5" />
+      <path d="M3 8h14M3 13h14" />
+    </symbol>
+    <symbol id="i-close" viewBox="0 0 20 20"><path d="M5 5l10 10M15 5L5 15" /></symbol>
+    <symbol id="i-prev" viewBox="0 0 20 20"><path d="M12 4l-6 6 6 6" /></symbol>
+    <symbol id="i-next" viewBox="0 0 20 20"><path d="M8 4l6 6-6 6" /></symbol>
+    <symbol id="i-expand" viewBox="0 0 20 20">
+      <path d="M3 7V3h4M17 13v4h-4M17 7V3h-4M3 13v4h4" />
+    </symbol>
+  </svg>
+
   <main id="app">
 
-    <!-- HOME -->
-    <section id="home" class="screen active">
-      <div class="home-inner">
-        <h1 class="logo">Power<span class="strike">Point</span><span class="accent">less</span></h1>
-        <p class="tagline">Klick. Steh auf. Präsentiere. Keine Ausreden.</p>
-        <button id="start-btn" class="big-btn">Los geht's</button>
-        <p class="hint">Tipp: Die Person rechts vom Klicker präsentiert. Pfeile / Leertaste = Slides wechseln.</p>
-      </div>
-    </section>
+    <!-- ============================================================
+         TAFEL — Auswahl, Filter und Start in einer Fläche.
+         (ersetzt die früheren drei Schirme Home / Kategorien / Liste)
+         ============================================================ -->
+    <section id="board" class="screen active">
 
-    <!-- CATEGORIES -->
-    <section id="categories" class="screen">
-      <header class="cat-header">
-        <h2>Wähle deine Kategorie</h2>
-        <p class="muted">Welche Art von Schmerz möchtest du heute deinen Freunden zufügen?</p>
+      <header class="housing">
+        <div class="housing-brand">
+          <h1 class="logo">Power<span class="strike">Point</span><span class="less">less</span></h1>
+          <p class="housing-note">Klick. Steh auf. Präsentiere. Keine Ausreden.</p>
+        </div>
+        <dl id="home-stats" class="totals"></dl>
       </header>
-      <div class="cat-quick-actions">
-        <button id="random-all-btn" class="big-btn">🎲 Zufällige Präsi</button>
-        <button id="show-all-btn" class="big-btn ghost">📋 Alle anzeigen</button>
+
+      <div class="controls">
+        <div class="ctl-row">
+          <div class="field">
+            <svg class="field-icon" aria-hidden="true"><use href="#i-search" /></svg>
+            <input id="search-input" class="field-input" type="search"
+                   placeholder="Titel, Tag oder Kategorie suchen"
+                   aria-label="Präsentationen durchsuchen" autocomplete="off" spellcheck="false" />
+            <kbd class="field-key">/</kbd>
+          </div>
+          <div id="style-filter" class="seg" role="group" aria-label="Deck-Klasse"></div>
+          <button id="clear-filters" class="ctl-reset" type="button" hidden>Filter zurücksetzen</button>
+        </div>
+
+        <div id="cat-grid" class="cat-strip" role="group" aria-label="Kategorie"></div>
+        <div class="tag-row">
+          <div id="tag-bar" class="tag-bar" role="group" aria-label="Tags"></div>
+          <button id="tag-toggle" class="tag-more" type="button"
+                  aria-expanded="false" aria-controls="tag-bar"></button>
+        </div>
       </div>
-      <div id="cat-grid" class="cat-grid"></div>
-      <button id="back-home-btn" class="ghost-btn-text">← zurück</button>
+
+      <div class="board">
+        <div class="board-lip">
+          <p id="list-title" class="lip-state"></p>
+          <button id="random-from-cat" class="draw" type="button">
+            <svg class="draw-icon" aria-hidden="true"><use href="#i-draw" /></svg>
+            <span>Zufall ziehen</span>
+            <kbd>R</kbd>
+          </button>
+        </div>
+
+        <div class="board-head" aria-hidden="true">
+          <span class="c-nr">Nr</span>
+          <span class="c-dur">Folien</span>
+          <span class="c-th">Thema</span>
+          <span class="c-kat">Kategorie</span>
+          <span class="c-kl">Klasse</span>
+        </div>
+
+        <div id="pres-grid" class="leaves" role="listbox" tabindex="0"
+             aria-label="Präsentationen" aria-activedescendant=""></div>
+
+        <div id="board-empty" class="board-empty" hidden>
+          <p class="empty-head">Nichts gefunden.</p>
+          <p class="empty-note">Zu streng gefiltert. Die Tafel ist leer, aber nicht schuld.</p>
+          <button id="empty-reset" class="draw" type="button"><span>Filter zurücksetzen</span></button>
+        </div>
+
+        <div class="board-foot">
+          <span id="result-count" class="foot-count"></span>
+          <span class="foot-keys">
+            <kbd>↑</kbd><kbd>↓</kbd> wählen
+            <kbd>↵</kbd><kbd>␣</kbd> halten
+            <kbd>R</kbd> Zufall
+            <kbd>/</kbd> suchen
+            <kbd>0–9</kbd> Nummer
+          </span>
+        </div>
+      </div>
+
+      <p id="board-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
     </section>
 
-    <!-- PRESENTATION LIST -->
-    <section id="presentation-list" class="screen">
-      <header class="cat-header">
-        <h2 id="list-title">Wähle eine Präsentation</h2>
-        <p id="list-subtitle" class="muted"></p>
-      </header>
-      <div class="list-actions">
-        <button id="random-from-cat" class="big-btn">🎲 Zufällige aus dieser Kategorie</button>
-      </div>
-      <div id="pres-grid" class="pres-grid"></div>
-      <button id="back-cat-btn" class="ghost-btn-text">← Kategorien</button>
-    </section>
-
-    <!-- PRESENTATION (Fullscreen) -->
+    <!-- ============================================================
+         PRÄSENTATION — Bühne im Gehäuse, Bedienung in eigenen Bändern,
+         damit nichts über der Folie liegt.
+         ============================================================ -->
     <section id="presentation" class="screen presentation-screen">
-      <div id="slide" class="slide">
-        <!-- dynamisch befüllt -->
+      <header class="run-bar">
+        <span id="slide-counter" class="run-counter"></span>
+        <div class="run-bar-acts">
+          <button id="full-btn" class="run-icon" type="button" title="Vollbild (F)" aria-label="Vollbild">
+            <svg aria-hidden="true"><use href="#i-expand" /></svg>
+          </button>
+          <button id="exit-btn" class="run-icon" type="button" title="Zurück zur Tafel (Esc)" aria-label="Zurück zur Tafel">
+            <svg aria-hidden="true"><use href="#i-close" /></svg>
+          </button>
+        </div>
+      </header>
+
+      <div id="stage" class="stage">
+        <div id="slide" class="slide"><!-- feste 16:9-Folie, als Ganzes skaliert --></div>
       </div>
-      <div class="slide-overlay">
-        <header class="slide-topbar">
-          <span id="slide-counter" class="counter"></span>
-          <button id="exit-btn" class="ghost-btn" title="Zurück (Esc)">×</button>
-        </header>
-        <footer class="slide-footer">
-          <button id="prev-btn" class="nav-btn">← Zurück</button>
-          <button id="next-btn" class="nav-btn primary">Weiter →</button>
-        </footer>
-      </div>
+
+      <footer class="run-foot">
+        <div class="run-progress"><div id="progress-fill"></div></div>
+        <div class="run-foot-row">
+          <button id="prev-btn" class="run-btn" type="button">
+            <svg aria-hidden="true"><use href="#i-prev" /></svg><span>Zurück</span>
+          </button>
+          <span id="run-deck" class="run-deck"></span>
+          <button id="next-btn" class="run-btn primary" type="button">
+            <span>Weiter</span><svg aria-hidden="true"><use href="#i-next" /></svg>
+          </button>
+        </div>
+      </footer>
     </section>
 
-    <!-- END -->
+    <!-- ============================================================
+         ANKUNFT
+         ============================================================ -->
     <section id="end" class="screen">
-      <div class="home-inner">
-        <h2 class="end-title">Applaus, Applaus.</h2>
-        <p id="end-line" class="tagline"></p>
-        <div class="end-actions">
-          <button id="end-back-btn" class="ghost-btn-text">← zurück zur letzten Slide</button>
-          <button id="again-btn" class="big-btn">Nächstes Opfer</button>
-          <button id="end-list-btn" class="ghost-btn-text">andere Präsentation wählen</button>
-          <button id="end-cat-btn" class="ghost-btn-text">andere Kategorie</button>
+      <div class="arrival">
+        <h2 class="arrival-title">Applaus, Applaus.</h2>
+        <p id="end-line" class="arrival-line"></p>
+        <p id="end-deck" class="arrival-deck"></p>
+        <div class="arrival-acts">
+          <button id="again-btn" class="draw big" type="button">
+            <svg class="draw-icon" aria-hidden="true"><use href="#i-draw" /></svg>
+            <span>Nächstes Opfer</span>
+          </button>
+          <button id="end-back-btn" class="link-btn" type="button">Zurück zur letzten Folie</button>
+          <button id="end-list-btn" class="link-btn" type="button">Zurück zur Tafel</button>
         </div>
       </div>
     </section>
 
   </main>
 
-  <script src="presentations.js"></script>
+  <script src="data/meta.js"></script>
+  <script src="data/decks-classic.js"></script>
+  <script src="data/decks-pro.js"></script>
+  <script src="data/decks-chaos.js"></script>
+  <script src="data/decks-sharp.js"></script>
   <script src="game.js"></script>
 </body>
 </html>

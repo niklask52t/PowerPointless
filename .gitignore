@@ -6,3 +6,7 @@ Thumbs.db
 .idea/
 dist/
 build/
+
+# Arbeitsablage der Design-Werkzeuge (Screenshots, Berichte) — nicht ins Repo
+.taste-skill/
+.impeccable/hook.cache.json
