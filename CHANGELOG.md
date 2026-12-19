@@ -2,6 +2,16 @@
 
 Alle nennenswerten Änderungen an PowerPointless landen hier.
 
+## [0.6.1] — 2026-12-19
+
+### Aufgeräumt: unbenutzte Bilder entfernt
+
+- **51 Bilder gelöscht (~36 MB)**, die nach dem Deck-Austausch in 0.6.0 keine Folie mehr benutzt hat. Der Projektordner (z. B. für den USB-Stick) schrumpft damit von 44 auf knapp 8 MB; in der Git-Historie bleiben die Dateien erhalten
+  - `assets/karaoke/` komplett (28 Bilder aus den PPT-Karaoke-Vorlagen der entfernten Decks Ernährung, Start-up und Delfine, darunter ein einzelnes 16-MB-PNG)
+  - 23 Bilder aus `assets/flickr/` der entfernten Decks (Tauben, Socken, Ketchup, Kühlschrank, Montag, Bundeskanzler, Lebenslauf, Drohnen …)
+- `assets/flickr/` enthält jetzt nur noch die 57 Bilder, auf die eine Folie zeigt
+- `PRODUCT.md`: Deck-Zahlen pro Datei und Asset-Liste auf den aktuellen Stand gebracht
+
 ## [0.6.0] — 2026-12-19
 
 ### Die Bedienoberfläche ist jetzt eine Abfahrtstafel
