@@ -1,0 +1,303 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-19T00:00:00Z",
+  "title": "Design System: PowerPointless",
+  "seededFrom": "8d51d8ba7745d961",
+  "extensions": {
+    "colorMeta": {
+      "lacquer": {
+        "role": "primary",
+        "displayName": "Lackrot",
+        "canonical": "#c0291d",
+        "purpose": "Hauptaktion und laufender Zustand — sonst nichts.",
+        "tonalRamp": ["#2b0e0a", "#511711", "#7a1f16", "#a0241a", "#c0291d", "#d4352a", "#e5786f", "#f6d5d1"]
+      },
+      "lacquer-hi": {
+        "role": "primary",
+        "displayName": "Lackrot hell",
+        "canonical": "#d4352a",
+        "purpose": "Ausschliesslich Hover auf lackroter Flaeche.",
+        "tonalRamp": ["#2e100c", "#561a14", "#80241b", "#aa2d22", "#d4352a", "#e05449", "#ec9088", "#f9dcd9"]
+      },
+      "lamp": {
+        "role": "secondary",
+        "displayName": "Bernstein",
+        "canonical": "#e8a020",
+        "purpose": "Die Lampe: ausgewaehlte Zeile, betontes 'less' im Logo, Textauswahl, Fokusrahmen des Suchfelds.",
+        "tonalRamp": ["#2a1c05", "#4f330a", "#754c0f", "#9c6714", "#c2821a", "#e8a020", "#f2be62", "#faecd2"]
+      },
+      "steel": {
+        "role": "neutral",
+        "displayName": "Stahl",
+        "canonical": "#24282a",
+        "purpose": "Grund von Kopfband, Filterleiste und Lauf-Baendern.",
+        "tonalRamp": ["#0d0f10", "#191c1d", "#24282a", "#2d3234", "#434a4d", "#6d7679", "#a8b0b2", "#e4e8e9"]
+      },
+      "steel-deep": {
+        "role": "neutral",
+        "displayName": "Stahl tief",
+        "canonical": "#191c1d",
+        "purpose": "Grund hinter allem, Feldinnenflaechen, jede Fuge zwischen Gehaeuseteilen.",
+        "tonalRamp": ["#0a0b0c", "#121415", "#191c1d", "#242829", "#3b4143", "#657072", "#a3acae", "#e2e6e7"]
+      },
+      "steel-lip": {
+        "role": "neutral",
+        "displayName": "Stahl-Lippe",
+        "canonical": "#2d3234",
+        "purpose": "Dunkle Tafelkante ueber den Zeilen, Hover-Grund sekundaerer Lauf-Knoepfe.",
+        "tonalRamp": ["#0e1011", "#1a1d1e", "#232728", "#2d3234", "#454c4e", "#6f787a", "#a9b1b3", "#e5e9ea"]
+      },
+      "steel-rule": {
+        "role": "neutral",
+        "displayName": "Stahl-Linie",
+        "canonical": "#343a3c",
+        "purpose": "Jede Umrandung auf Gehaeusegrund — Felder, Segmente, Chips, Icon-Knoepfe.",
+        "tonalRamp": ["#101213", "#1c2021", "#282d2e", "#343a3c", "#4b5355", "#747d80", "#adb5b7", "#e7ebec"]
+      },
+      "steel-ink": {
+        "role": "neutral",
+        "displayName": "Stahl-Tinte",
+        "canonical": "#e9e4d7",
+        "purpose": "Schrift auf Stahl und Fokusring auf dunklem Grund.",
+        "tonalRamp": ["#232117", "#3d3a2a", "#5a553f", "#7a7458", "#9d9679", "#c1baa5", "#e9e4d7", "#f7f5ee"]
+      },
+      "steel-mute": {
+        "role": "neutral",
+        "displayName": "Stahl-Stumm",
+        "canonical": "#9a9488",
+        "purpose": "Ruhezustand jeder Beschriftung auf Stahl: Labels, inaktive Knoepfe, Platzhalter, Nebenzahlen.",
+        "tonalRamp": ["#1e1c19", "#36332d", "#514d44", "#6f6a5e", "#8a8478", "#9a9488", "#c0bbb1", "#eceae5"]
+      },
+      "flap": {
+        "role": "neutral",
+        "displayName": "Knochenkarton",
+        "canonical": "#e9e4d7",
+        "purpose": "Die Tafelflaeche selbst und der Grund der Ankunftskarte.",
+        "tonalRamp": ["#232117", "#3d3a2a", "#5a553f", "#7a7458", "#9d9679", "#c1baa5", "#e9e4d7", "#f7f5ee"]
+      },
+      "flap-hi": {
+        "role": "neutral",
+        "displayName": "Karton hell",
+        "canonical": "#f4f1e7",
+        "purpose": "Nur Zeilen-Hover.",
+        "tonalRamp": ["#26241a", "#423f2e", "#605b45", "#827c60", "#a69f81", "#cac3a9", "#e8e3d4", "#f4f1e7"]
+      },
+      "flap-2": {
+        "role": "neutral",
+        "displayName": "Karton dunkel",
+        "canonical": "#ded9cb",
+        "purpose": "Spaltenkopf- und Statusband — die beiden eingefassten Baender der Tafel.",
+        "tonalRamp": ["#211f16", "#3a3728", "#56513c", "#746f55", "#979075", "#bbb49f", "#ded9cb", "#f3f1e9"]
+      },
+      "flap-edge": {
+        "role": "neutral",
+        "displayName": "Blattkante",
+        "canonical": "#cfc9ba",
+        "purpose": "Haarlinie zwischen den Zeilen, Trennstrich der Ankunftskarte, Scrollbalken-Daumen, Unterstreichung der Textknoepfe.",
+        "tonalRamp": ["#1f1d15", "#373426", "#524e3a", "#6f6a52", "#918b72", "#b3ad9a", "#cfc9ba", "#eeebe4"]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Tinte",
+        "canonical": "#17191a",
+        "purpose": "Zeilentitel und jede Kante, die ein Band gegen die Zeilen abgrenzt.",
+        "tonalRamp": ["#090a0a", "#101112", "#17191a", "#222526", "#3a3f41", "#646d70", "#a2abad", "#e1e6e7"]
+      },
+      "ink-mute": {
+        "role": "neutral",
+        "displayName": "Tinte stumm",
+        "canonical": "#5f5a4e",
+        "purpose": "Spaltenkoepfe, Nebenzahlen, Kategorietext, Statusband.",
+        "tonalRamp": ["#171511", "#2a271f", "#403c31", "#5f5a4e", "#7d7767", "#a19a88", "#c7c0b0", "#ebe8e1"]
+      }
+    },
+    "typographyMeta": {
+      "logo": { "displayName": "Logo", "purpose": "Nur die Wortmarke: 'Point' in Lackrot durchgestrichen (4px), 'less' in Bernstein." },
+      "screen-title": { "displayName": "Screen Title", "purpose": "Nur der Ankunftstitel." },
+      "empty-head": { "displayName": "Empty Head", "purpose": "Nur die Ueberschrift des leeren Zustands." },
+      "row-title": { "displayName": "Row Title", "purpose": "Das Thema in der Deck-Zeile; unter der Lampe auf 800." },
+      "body": { "displayName": "Body", "purpose": "Die wenigen ganzen Saetze im System; Ankunftszeile 17px/1.45, max 34ch." },
+      "total-value": { "displayName": "Total Value", "purpose": "Die vier echten Summen im Kopfband, tabellarisch." },
+      "row-number": { "displayName": "Row Number", "purpose": "Stabile Tafelnummer pro Deck, filterunabhaengig, zentriert." },
+      "column-head": { "displayName": "Column Head", "purpose": "Nur die fuenf Spaltenkoepfe, gesperrte Versalien." },
+      "label-caps": { "displayName": "Label Caps", "purpose": "Segment- und Reset-Knoepfe, Tafelkante, Statusband, Lauf-Baender." },
+      "action-caps": { "displayName": "Action Caps", "purpose": "Hauptaktion und primaerer Lauf-Knopf." },
+      "stamp": { "displayName": "Stamp", "purpose": "Der Stempel 'gehalten', -3 Grad gedreht." }
+    },
+    "shadows": [
+      { "name": "board-hang", "value": "inset 0 1px 0 rgba(0,0,0,0.5), 0 1px 0 #343a3c, 0 14px 38px rgba(0,0,0,0.42)", "purpose": "Die Tafel haengt im Gehaeuse — der einzige weiche Schatten der Oberflaeche." },
+      { "name": "arrival-card", "value": "0 1px 0 #343a3c, 0 18px 48px rgba(0,0,0,0.5)", "purpose": "Die Ankunftskarte, freistehend auf Stahl-tief." },
+      { "name": "housing-lip", "value": "inset 0 -1px 0 #343a3c", "purpose": "Lichtkante unter dem Kopfband." },
+      { "name": "leaf-selected-frame", "value": "inset 0 0 0 1px #cfc9ba", "purpose": "Einfassung der ausgewaehlten Zeile, ohne Layoutsprung." },
+      { "name": "class-outline", "value": "inset 0 0 0 1px #17191a", "purpose": "Klassenmarke 'Boardroom' als Kontur statt Flaeche." }
+    ],
+    "motion": [
+      { "name": "ease-out", "value": "cubic-bezier(0.23, 1, 0.32, 1)", "purpose": "Alles Eintretende; die eingebauten Kurven sind zu weich." },
+      { "name": "ease-in-out", "value": "cubic-bezier(0.77, 0, 0.175, 1)", "purpose": "Symmetrische Zustandswechsel." },
+      { "name": "flap", "value": "flap 120ms var(--ease-out)", "purpose": "Der eine Signature-Move: nur auf .leaf.is-flapping, nur Titel und Nummer; zehn Schritte 46-144ms." },
+      { "name": "lamp-on", "value": "lamp-on 420ms var(--ease-out)", "purpose": "Die Landung des Zufallszugs: Nummernzelle blendet von Lackrot auf Bernstein." },
+      { "name": "control-state", "value": "140ms ease", "purpose": "Farbe, Rahmen und transform an Bedienelementen." },
+      { "name": "row-state", "value": "120ms ease", "purpose": "Zeilengrund bei Hover." },
+      { "name": "progress", "value": "width 180ms var(--ease-out)", "purpose": "Fortschrittsbalken der laufenden Praesentation." },
+      { "name": "press", "value": "scale(0.97)", "purpose": "Active-Stauchung auf Hauptaktion und Lauf-Knoepfen." },
+      { "name": "reduced-motion", "value": "@media (prefers-reduced-motion: reduce) { animation: none }", "purpose": "flap und lamp-on entfallen ersatzlos; der Zufallszug setzt das Ergebnis sofort." }
+    ],
+    "breakpoints": [
+      { "name": "cols-drop-kat", "value": "1180px" },
+      { "name": "cols-drop-dur-kl", "value": "860px" },
+      { "name": "coarse-pointer", "value": "(hover: none) and (pointer: coarse)" }
+    ],
+    "grid": [
+      { "name": "--row-h", "value": "38px", "note": "860px: 56px; coarse pointer: 46px" },
+      { "name": "--col-nr", "value": "54px", "note": "860px: 44px" },
+      { "name": "--col-dur", "value": "126px", "note": "1180px: 104px; 860px: 0" },
+      { "name": "--col-kat", "value": "236px", "note": "1180px: 0" },
+      { "name": "--col-kl", "value": "112px", "note": "860px: 0" },
+      { "name": "--cell-gap", "value": "14px", "note": "860px: 10px" },
+      { "name": "--pad-x", "value": "20px", "note": "860px: 12px" },
+      { "name": "--cols", "value": "var(--col-nr) var(--col-dur) minmax(0, 1fr) var(--col-kat) var(--col-kl)", "note": "Kopf und Blatt lesen dieselbe Deklaration." }
+    ],
+    "bands": [
+      { "name": "housing", "value": "66px" },
+      { "name": "board-lip", "value": "42px" },
+      { "name": "board-head", "value": "32px" },
+      { "name": "board-foot", "value": "30px" },
+      { "name": "run-bar", "value": "42px" },
+      { "name": "run-progress", "value": "3px" },
+      { "name": "run-foot-row", "value": "49px" }
+    ],
+    "outOfScope": {
+      "name": "Folien-Master",
+      "note": "styles.css ab 'PRÄSENTATIONS-SCREEN' und game.js ab 'SLIDE-RENDERER': .style-pro / .style-chaos / .vibe-* / .layout-*, 12 Layouts, Diagramm-Palette, feste 1600x900-Buehne. Eigenes aelteres System, gesondert gefuehrt, Token gehoeren nicht hierher."
+    },
+    "knownGaps": [
+      "Die Fallblatt-Fuge ist border-bottom: 1px solid var(--flap-edge) — die ehrliche Code-Antwort; eine gerasterte Fugenplatte koennte sie ersetzen, falls Bilderzeugung verfuegbar wird.",
+      "Die Filterleiste erreicht die vertraglichen 52px nicht: drei Reihen ergeben ~115px, die Tafelkante sitzt bei 1440x900 auf y≈210. Dokumentierter Ist-Zustand, kein Zielwert."
+    ]
+  },
+  "components": [
+    {
+      "name": "Hauptaktion (Zufall ziehen)",
+      "kind": "button",
+      "refersTo": "draw",
+      "description": "Der einzige lackrote Knopf auf der Tafel; startet den Zufallszug.",
+      "html": "<button class=\"ds-draw\" type=\"button\"><svg class=\"ds-draw-icon\" viewBox=\"0 0 20 20\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"14\" height=\"14\" rx=\"1.5\"/><path d=\"M3 8h14M3 13h14\"/></svg><span>Zufall ziehen</span><kbd class=\"ds-kbd\">R</kbd></button>",
+      "css": ".ds-draw { background: #c0291d; border: 0; color: #fff; font: 800 11.5px/1 \"Inter\", sans-serif; letter-spacing: 0.12em; text-transform: uppercase; height: 30px; padding: 0 13px; cursor: pointer; display: inline-flex; align-items: center; gap: 9px; transition: background 140ms ease, transform 140ms cubic-bezier(0.23,1,0.32,1); } .ds-draw svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: square; stroke-linejoin: miter; flex: none; } .ds-kbd { font: 600 10px/1 \"Inter\", sans-serif; padding: 3px 5px; border: 1px solid rgba(255,255,255,0.5); min-width: 17px; text-align: center; opacity: 0.85; } .ds-draw:hover { background: #d4352a; } .ds-draw:active { transform: scale(0.97); } .ds-draw:focus-visible { outline: 2px solid #e9e4d7; outline-offset: 2px; } .ds-draw:disabled { background: #343a3c; color: #9a9488; cursor: not-allowed; transform: none; }"
+    },
+    {
+      "name": "Klassen-Segment",
+      "kind": "nav",
+      "refersTo": "seg-btn",
+      "description": "Drei gekoppelte Umschalter mit Trefferzahlen; der aktive kehrt Flaeche und Schrift um.",
+      "html": "<div class=\"ds-seg\" role=\"group\" aria-label=\"Deck-Klasse\"><button class=\"ds-seg-btn\" type=\"button\" aria-pressed=\"true\">Alle <span class=\"ds-n\">44</span></button><button class=\"ds-seg-btn\" type=\"button\" aria-pressed=\"false\">Boardroom <span class=\"ds-n\">10</span></button><button class=\"ds-seg-btn\" type=\"button\" aria-pressed=\"false\">Brainrot <span class=\"ds-n\">11</span></button></div>",
+      "css": ".ds-seg { display: flex; border: 1px solid #343a3c; height: 32px; background: #24282a; } .ds-seg-btn { background: none; border: 0; border-right: 1px solid #343a3c; color: #9a9488; font: 600 11px/1 \"Inter\", sans-serif; letter-spacing: 0.1em; text-transform: uppercase; padding: 0 13px; cursor: pointer; white-space: nowrap; display: flex; align-items: center; gap: 7px; transition: color 140ms ease, background 140ms ease; } .ds-seg-btn:last-child { border-right: 0; } .ds-seg-btn .ds-n { font-variant-numeric: tabular-nums; letter-spacing: 0; color: #9a9488; } .ds-seg-btn:hover { color: #e9e4d7; } .ds-seg-btn[aria-pressed=\"true\"] { background: #e9e4d7; color: #24282a; } .ds-seg-btn[aria-pressed=\"true\"] .ds-n { color: #5a5f61; } .ds-seg-btn:focus-visible { outline: 2px solid #e9e4d7; outline-offset: -2px; } .ds-seg-btn[aria-pressed=\"true\"]:focus-visible { outline-color: #191c1d; }"
+    },
+    {
+      "name": "Kategorieknopf",
+      "kind": "chip",
+      "refersTo": "cat-btn",
+      "description": "Konturknopf mit Trefferzahl; aktiv gefuellt mit der Kategoriefarbe aus der Registry.",
+      "html": "<button class=\"ds-cat-btn\" type=\"button\" aria-pressed=\"true\" style=\"--ds-cat-color:#e8a020\">Arbeit &amp; Buero <span class=\"ds-n\">7</span></button>",
+      "css": ".ds-cat-btn { background: none; border: 1px solid #343a3c; color: #9a9488; font: 600 11.5px/1 \"Inter\", sans-serif; height: 30px; padding: 0 11px; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; transition: color 140ms ease, border-color 140ms ease, background 140ms ease; } .ds-cat-btn .ds-n { font-variant-numeric: tabular-nums; font-size: 10.5px; color: #9a9488; } .ds-cat-btn:hover:not([aria-pressed=\"true\"]) { color: #e9e4d7; border-color: #9a9488; } .ds-cat-btn[aria-pressed=\"true\"] { background: var(--ds-cat-color, #e9e4d7); border-color: var(--ds-cat-color, #e9e4d7); color: #191c1d; } .ds-cat-btn[aria-pressed=\"true\"] .ds-n { color: inherit; opacity: 0.78; } .ds-cat-btn:focus-visible { outline: 2px solid #e9e4d7; outline-offset: -2px; } .ds-cat-btn[aria-pressed=\"true\"]:focus-visible { outline-color: #191c1d; }"
+    },
+    {
+      "name": "Tag-Chip",
+      "kind": "chip",
+      "refersTo": "tag-chip",
+      "description": "Mehrfachfilter; null Treffer heisst durchgestrichen und deaktiviert, nicht entfernt.",
+      "html": "<div class=\"ds-tag-bar\"><button class=\"ds-tag-chip\" type=\"button\" aria-pressed=\"false\">Gaming <span class=\"ds-n\">6</span></button><button class=\"ds-tag-chip\" type=\"button\" aria-pressed=\"true\">Essen <span class=\"ds-n\">4</span></button><button class=\"ds-tag-chip\" type=\"button\" aria-pressed=\"false\" disabled>Tiere <span class=\"ds-n\">0</span></button></div>",
+      "css": ".ds-tag-bar { display: flex; gap: 5px; background: #24282a; } .ds-tag-chip { background: none; border: 1px solid #343a3c; color: #9a9488; font: 600 11px/1 \"Inter\", sans-serif; height: 26px; padding: 0 9px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; transition: color 140ms ease, border-color 140ms ease, background 140ms ease; } .ds-tag-chip .ds-n { font-variant-numeric: tabular-nums; font-size: 10.5px; color: #9a9488; } .ds-tag-chip:hover:not([aria-pressed=\"true\"]):not(:disabled) { color: #e9e4d7; border-color: #9a9488; } .ds-tag-chip[aria-pressed=\"true\"] { background: #c0291d; border-color: #c0291d; color: #fff; } .ds-tag-chip[aria-pressed=\"true\"] .ds-n { color: #fbe3e0; } .ds-tag-chip:disabled { cursor: default; color: #77807f; border-color: #30383a; text-decoration: line-through; text-decoration-thickness: 1px; } .ds-tag-chip:disabled .ds-n { color: #77807f; } .ds-tag-chip:focus-visible { outline: 2px solid #e9e4d7; outline-offset: -2px; }"
+    },
+    {
+      "name": "Suchfeld",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "32px-Kasten in Stahl-tief mit Lupe und Tastenhinweis; Fokus setzt den Rahmen auf Bernstein.",
+      "html": "<div class=\"ds-field\"><svg class=\"ds-field-icon\" viewBox=\"0 0 20 20\" aria-hidden=\"true\"><circle cx=\"9\" cy=\"9\" r=\"5.5\"/><path d=\"M13 13l4 4\"/></svg><input class=\"ds-field-input\" type=\"search\" placeholder=\"Titel, Tag oder Kategorie suchen\" aria-label=\"Praesentationen durchsuchen\" autocomplete=\"off\" spellcheck=\"false\" /><kbd class=\"ds-field-key\">/</kbd></div>",
+      "css": ".ds-field { display: flex; align-items: center; gap: 8px; background: #191c1d; border: 1px solid #343a3c; height: 32px; padding: 0 9px; flex: 0 1 320px; min-width: 190px; } .ds-field:focus-within { border-color: #e8a020; } .ds-field-icon { width: 15px; height: 15px; fill: none; stroke: #9a9488; stroke-width: 1.6; stroke-linecap: square; flex: none; } .ds-field-input { flex: 1; min-width: 0; height: 100%; background: none; border: 0; color: #e9e4d7; font: 400 13px/1 \"Inter\", sans-serif; outline: none; padding: 0; caret-color: #c0291d; } .ds-field-input::placeholder { color: #9a9488; } .ds-field-input::-webkit-search-cancel-button { display: none; } .ds-field-key { font: 600 10px/1 \"Inter\", sans-serif; padding: 3px 5px; border: 1px solid #343a3c; color: #9a9488; min-width: 17px; text-align: center; } .ds-field:focus-within .ds-field-key { opacity: 0; }"
+    },
+    {
+      "name": "Deck-Zeile (Blatt)",
+      "kind": "custom",
+      "refersTo": "leaf",
+      "description": "Das Signature-Element: eine Praesentation pro Zeile auf dem deklarierten Raster, Lampe auf der Auswahl.",
+      "html": "<div class=\"ds-leaves\" role=\"listbox\" aria-label=\"Praesentationen\"><div class=\"ds-board-head\" aria-hidden=\"true\"><span>Nr</span><span>Folien</span><span>Thema</span><span>Kategorie</span><span>Klasse</span></div><div class=\"ds-leaf\" role=\"option\" aria-selected=\"true\"><span class=\"ds-leaf-nr\">07</span><span class=\"ds-leaf-dur\"><span class=\"ds-leaf-bar\" style=\"width:54px\"></span><span class=\"ds-leaf-n\">11</span></span><span class=\"ds-leaf-th\"><span class=\"ds-title\">Warum Delfine kein Steuerrecht brauchen</span><span class=\"ds-leaf-stamp\">gehalten</span></span><span class=\"ds-leaf-kat\">Tiere &middot; Wissenschaft</span><span class=\"ds-leaf-kl ds-is-pro\">Boardroom</span></div><div class=\"ds-leaf\" role=\"option\" aria-selected=\"false\"><span class=\"ds-leaf-nr\">08</span><span class=\"ds-leaf-dur\"><span class=\"ds-leaf-bar\" style=\"width:30px\"></span><span class=\"ds-leaf-n\">7</span></span><span class=\"ds-leaf-th\"><span class=\"ds-title\">Mein Toaster hat Meinungen</span></span><span class=\"ds-leaf-kat\">Haushalt</span><span class=\"ds-leaf-kl ds-is-chaos\">Brainrot</span></div></div>",
+      "css": ".ds-leaves { background: #e9e4d7; --ds-cols: 54px 126px minmax(0,1fr) 236px 112px; --ds-pad-x: 20px; --ds-cell-gap: 14px; } .ds-board-head { display: grid; grid-template-columns: var(--ds-cols); align-items: center; padding: 0 var(--ds-pad-x); height: 32px; background: #ded9cb; border-bottom: 1px solid #17191a; font: 600 10px/1 \"Inter\", sans-serif; letter-spacing: 0.18em; text-transform: uppercase; color: #5f5a4e; } .ds-board-head span { padding-right: var(--ds-cell-gap); } .ds-leaf { display: grid; grid-template-columns: var(--ds-cols); align-items: center; width: 100%; height: 38px; padding: 0 var(--ds-pad-x); background: none; border: 0; border-bottom: 1px solid #cfc9ba; color: #17191a; font: 400 14px/1 \"Inter\", sans-serif; text-align: left; cursor: pointer; transition: background 120ms ease; } .ds-leaf-nr { font: 600 12.5px/1 \"Inter\", sans-serif; font-variant-numeric: tabular-nums; color: #5f5a4e; justify-self: start; padding: 4px 6px; min-width: 30px; text-align: center; } .ds-leaf-dur { display: grid; grid-template-columns: 1fr 22px; align-items: center; gap: 9px; padding-right: var(--ds-cell-gap); } .ds-leaf-bar { height: 7px; background: #24282a; justify-self: start; max-width: 100%; } .ds-leaf-n { font: 600 11.5px/1 \"Inter\", sans-serif; font-variant-numeric: tabular-nums; color: #5f5a4e; text-align: right; } .ds-leaf-th { font-size: 15px; font-weight: 600; letter-spacing: -0.008em; min-width: 0; overflow: hidden; white-space: nowrap; display: flex; align-items: center; gap: 9px; padding-right: var(--ds-cell-gap); } .ds-title { overflow: hidden; text-overflow: ellipsis; } .ds-leaf-stamp { flex: none; font: 800 9px/1 \"Inter\", sans-serif; letter-spacing: 0.14em; text-transform: uppercase; color: #c0291d; border: 1px solid #c0291d; padding: 3px 5px; transform: rotate(-3deg); } .ds-leaf-kat { font-size: 12px; color: #5f5a4e; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding-right: var(--ds-cell-gap); } .ds-leaf-kl { font: 800 9px/1 \"Inter\", sans-serif; letter-spacing: 0.14em; text-transform: uppercase; padding: 4px 7px; justify-self: start; } .ds-is-chaos { background: #17191a; color: #e9e4d7; } .ds-is-pro { background: none; color: #17191a; box-shadow: inset 0 0 0 1px #17191a; } .ds-leaf:hover { background: #f4f1e7; } .ds-leaf[aria-selected=\"true\"] { background: #fbf9f2; box-shadow: inset 0 0 0 1px #cfc9ba; } .ds-leaf[aria-selected=\"true\"] .ds-leaf-th { font-weight: 800; } .ds-leaf[aria-selected=\"true\"] .ds-leaf-nr { background: #e8a020; color: #17191a; } .ds-leaf:focus-visible { outline: 2px solid #17191a; outline-offset: -2px; }"
+    },
+    {
+      "name": "Lauf-Knopf (primaer und sekundaer)",
+      "kind": "button",
+      "refersTo": "run-btn",
+      "description": "Die Bedienung der laufenden Praesentation: Kontur fuer zurueck, Lackrot fuer weiter.",
+      "html": "<div class=\"ds-run-foot-row\"><button class=\"ds-run-btn\" type=\"button\"><svg viewBox=\"0 0 20 20\" aria-hidden=\"true\"><path d=\"M12 4l-6 6 6 6\"/></svg><span>Zur&uuml;ck</span></button><button class=\"ds-run-btn ds-primary\" type=\"button\"><span>Weiter</span><svg viewBox=\"0 0 20 20\" aria-hidden=\"true\"><path d=\"M8 4l6 6-6 6\"/></svg></button></div>",
+      "css": ".ds-run-foot-row { background: #24282a; height: 49px; display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 0 20px; } .ds-run-btn { flex: none; background: none; border: 1px solid #343a3c; color: #e9e4d7; font: 600 12.5px/1 \"Inter\", sans-serif; height: 32px; padding: 0 15px; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; transition: background 140ms ease, border-color 140ms ease, transform 140ms cubic-bezier(0.23,1,0.32,1); } .ds-run-btn svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: square; stroke-linejoin: miter; flex: none; } .ds-run-btn:hover:not(:disabled) { border-color: #9a9488; background: #2d3234; } .ds-run-btn:active { transform: scale(0.97); } .ds-run-btn:focus-visible { outline: 2px solid #e9e4d7; outline-offset: -2px; } .ds-run-btn:disabled { opacity: 0.32; cursor: not-allowed; transform: none; } .ds-primary { background: #c0291d; border-color: #c0291d; color: #fff; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; font-size: 11.5px; padding: 0 19px; } .ds-primary:hover:not(:disabled) { background: #d4352a; border-color: #d4352a; }"
+    },
+    {
+      "name": "Icon-Knopf",
+      "kind": "button",
+      "refersTo": "run-icon",
+      "description": "Konturquadrat 28x28 im oberen Laufband: Vollbild und zurueck zur Tafel.",
+      "html": "<div class=\"ds-run-bar-acts\"><button class=\"ds-run-icon\" type=\"button\" aria-label=\"Vollbild\"><svg viewBox=\"0 0 20 20\" aria-hidden=\"true\"><path d=\"M3 7V3h4M17 13v4h-4M17 7V3h-4M3 13v4h4\"/></svg></button><button class=\"ds-run-icon\" type=\"button\" aria-label=\"Zur&uuml;ck zur Tafel\"><svg viewBox=\"0 0 20 20\" aria-hidden=\"true\"><path d=\"M5 5l10 10M15 5L5 15\"/></svg></button></div>",
+      "css": ".ds-run-bar-acts { display: flex; gap: 6px; background: #24282a; padding: 7px 10px; } .ds-run-icon { background: none; border: 1px solid #343a3c; color: #9a9488; width: 28px; height: 28px; display: grid; place-items: center; cursor: pointer; transition: color 140ms ease, border-color 140ms ease; } .ds-run-icon svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: square; stroke-linejoin: miter; } .ds-run-icon:hover { color: #e9e4d7; border-color: #9a9488; } .ds-run-icon:focus-visible { outline: 2px solid #e9e4d7; outline-offset: -2px; }"
+    },
+    {
+      "name": "Textknopf",
+      "kind": "button",
+      "refersTo": "link-btn",
+      "description": "Die leiseste Aktion, nur auf Kartongrund in der Ankunft.",
+      "html": "<div class=\"ds-arrival-acts\"><button class=\"ds-link-btn\" type=\"button\">Zur&uuml;ck zur letzten Folie</button><button class=\"ds-link-btn\" type=\"button\">Zur&uuml;ck zur Tafel</button></div>",
+      "css": ".ds-arrival-acts { background: #e9e4d7; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px; } .ds-link-btn { background: none; border: 0; color: #5f5a4e; font: 600 12px/1 \"Inter\", sans-serif; padding: 8px 10px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: #cfc9ba; transition: color 140ms ease; } .ds-link-btn:hover { color: #17191a; text-decoration-color: #c0291d; } .ds-link-btn:focus-visible { outline: 2px solid #17191a; outline-offset: -2px; }"
+    },
+    {
+      "name": "Gehaeuse-Kopfband mit Summen",
+      "kind": "nav",
+      "refersTo": "total-value",
+      "description": "Logo-Wortspiel links, die vier echten Summen rechts in Tabellenziffern ueber gesperrten Kleinlabels.",
+      "html": "<header class=\"ds-housing\"><div class=\"ds-housing-brand\"><h1 class=\"ds-logo\">Power<span class=\"ds-strike\">Point</span><span class=\"ds-less\">less</span></h1><p class=\"ds-housing-note\">Klick. Steh auf. Pr&auml;sentiere. Keine Ausreden.</p></div><dl class=\"ds-totals\"><div><dd>44</dd><dt>Pr&auml;sentationen</dt></div><div><dd>429</dd><dt>Folien</dt></div><div><dd>8</dd><dt>Kategorien</dt></div><div><dd>32</dd><dt>Tags</dt></div></dl></header>",
+      "css": ".ds-housing { background: #24282a; border-bottom: 1px solid #191c1d; box-shadow: inset 0 -1px 0 #343a3c; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 0 20px; height: 66px; color: #e9e4d7; } .ds-housing-brand { display: flex; align-items: baseline; gap: 16px; min-width: 0; } .ds-logo { font-family: \"Anton\", \"Inter\", sans-serif; font-size: 31px; font-weight: 400; letter-spacing: -0.012em; text-transform: uppercase; line-height: 1; margin: 0; white-space: nowrap; } .ds-strike { color: #9a9488; text-decoration: line-through; text-decoration-color: #c0291d; text-decoration-thickness: 4px; } .ds-less { color: #e8a020; } .ds-housing-note { margin: 0; font: 400 12.5px/1 \"Inter\", sans-serif; color: #9a9488; white-space: nowrap; } .ds-totals { display: flex; gap: 26px; margin: 0; flex: none; } .ds-totals > div { text-align: right; } .ds-totals dt { font: 600 10px/1 \"Inter\", sans-serif; letter-spacing: 0.14em; text-transform: uppercase; color: #9a9488; } .ds-totals dd { margin: 0 0 4px; font: 600 16px/1 \"Inter\", sans-serif; font-variant-numeric: tabular-nums; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Die Abfahrtstafel",
+    "overview": "Die Bedien-Oberfläche ist ein Fallblattanzeiger am Hauptbahnhof: ein lackiertes Stahlgehäuse, in dem eine helle Tafel aus Knochenkarton hängt. 44 Präsentationen stehen als gleichwertige Zeilen untereinander wie Züge — eine pro Zeile, mit Nummer, Folienzahl, Thema, Kategorie und Klasse, in Tabellenziffern auf einem Raster, dessen Haarlinien man sieht. Die Grundfigur ist helle Datenfläche im dunklen Gehäuse, nicht dunkles UI mit Akzentfarbe: alles Bedienbare lebt auf Stahl an den Rändern, alles Lesbare auf Karton in der Mitte.\n\nDie Tafel verweigert ausdrücklich das Kachelraster aus Deck-Karten mit Emoji-Kachel, Badge und weichem Schatten, das diese Produktkategorie immer baut. Kacheln machen 44 Optionen unvergleichbar, Zeilen machen sie vergleichbar. Die Kategorie-Registry führt Emoji — die Oberfläche zeigt sie nicht; Kategorien und Tags erscheinen als Textknöpfe mit echter Trefferzahl. Es gibt keinen Verlauf, keine runden Ecken und keinen weichen Schatten im Inhalt; die einzige Weichheit im ganzen System ist der Schlagschatten, mit dem die Tafel im Gehäuse hängt.\n\nFarbe ist rationiert bis zur Härte. Lackrot trägt genau eine Sache — die Hauptaktion und den laufenden Zustand. Bernstein ist die Lampe und markiert die ausgewählte Zeile, sonst nichts. Alles andere ist Stahl, Karton, Tinte.",
+    "keyCharacteristics": [
+      "Eine sichtbare Rasterdeklaration (--cols, --row-h, --cell-gap, --pad-x) trägt Kopf, Zeilen und Fuß gleichermaßen.",
+      "Jede Zeile hat denselben Maßstab und denselben Grund — kein Deck bekommt mehr Fläche.",
+      "Alles Gezählte steht in Tabellenziffern sichtbar auf der Tafel.",
+      "Null Ecken, null Verlauf, null weicher Schatten im Inhalt.",
+      "Genau eine Bewegung im ganzen Produkt: der Zufallszug.",
+      "Tastatur ist gleichwertiger Pfad, nicht Zugabe."
+    ],
+    "rules": [
+      { "name": "Die Ein-Ding-Regel", "body": "Lackrot und Bernstein tragen je genau eine Aufgabe — Hauptaktion/Lauf und Auswahl. Audit: Gibt es auf einem Schirm zwei lackrote Flächen, von denen eine nicht die Hauptaktion ist, ist eine zu viel.", "section": "colors" },
+      { "name": "Die Helle-Fläche-Regel", "body": "Daten liegen auf Karton, Bedienung liegt auf Stahl. Ein Knopf, der mitten in der Tafel auf Kartongrund sitzt, ist ein Fehler — die einzige Ausnahme ist der Leerzustand, in dem keine Daten da sind.", "section": "colors" },
+      { "name": "Die Zahl-steht-da-Regel", "body": "Jede Zahl, die das System kennt, steht sichtbar und tabellarisch: Summen im Kopfband, Trefferzahlen an Kategorien, Klassen und Tags, Treffer- und Folienzahl im Statusband. Keine Zahl wird hinter „viele“ versteckt.", "section": "colors" },
+      { "name": "Die Rasterregel", "body": "Spaltenbreiten, Zeilenhöhe und Seitenrand sind Token in :root; Kopf, Zeilen und Fuß lesen dieselben. Audit: Wo ein grid-template-columns oder ein Seitenrand nicht aus --cols bzw. --pad-x kommt, sitzt etwas daneben.", "section": "layout" },
+      { "name": "Die Spalten-vor-Inhalt-Regel", "body": "Enge Schirme entfernen Spalten, nie Informationen aus einer Zeile. Was in der Zeile bleibt, bleibt vollständig.", "section": "layout" },
+      { "name": "Die Hängende-Tafel-Regel", "body": "Weicher Schatten beschreibt genau ein Verhältnis: eine Kartonfläche hängt in einem Stahlgehäuse. Innerhalb der Tafel ist jede Kante eine Haarlinie. Audit: Ein box-shadow mit Unschärfe auf etwas, das kleiner ist als die Tafel oder die Ankunftskarte, gehört nicht ins System.", "section": "elevation" },
+      { "name": "Die Tastatur-animiert-nie-Regel", "body": "Vom Nutzer hundertfach ausgelöste Aktionen bekommen keine Bewegung — das Weiterblättern der Folien hat keinen Übergang. Nur seltene Zustandswechsel dürfen Bewegung tragen. Jeder Tastendruck und jeder Klick während des Zufallszugs bricht ihn ab und springt sofort ans Ergebnis; Warten ist keine Pointe.", "section": "motion" },
+      { "name": "Die Reduced-Motion-Regel", "body": "Unter prefers-reduced-motion: reduce entfallen flap und lamp-on ersatzlos, und der Zufallszug setzt das Ergebnis sofort (auch bei weniger als drei Zeilen oder wenn die Tafel nicht sichtbar ist).", "section": "motion" }
+    ],
+    "dos": [
+      "Do jede gezählte Zahl in Inter mit font-variant-numeric: tabular-nums setzen — Summen, Zeilennummern, Folienzahlen, Chip-Zahlen, Zähler.",
+      "Do neue Spalten und Abstände aus den Rastertoken in :root nehmen (--cols, --row-h, --cell-gap, --pad-x) statt aus eigenen Werten.",
+      "Do Bedienelemente an den Rändern auf Stahl halten und die Tafelfläche den Daten lassen.",
+      "Do jede Hover-Regel hinter @media (hover: hover) and (pointer: fine) stellen.",
+      "Do Zustände stempeln statt löschen: durchgestrichener Chip mit echter Null, Stempel „gehalten“ statt verschwundener Zeile.",
+      "Do den Fokusring nach dem Grund wählen (Stahl-Tinte auf Gehäuse, Tinte auf Karton) und bei gefüllten Flächen nach außen legen.",
+      "Do Anton auf Logo, Schirmtitel und Leerzustands-Überschrift beschränken.",
+      "Do neue Icons als Inline-SVG-Symbol mit Strichstärke 1.6, square/miter und fill: none ergänzen."
+    ],
+    "donts": [
+      "Don't Eckenradien einführen — nichts im Bedien-UI ist über 0px gerundet, und der Weltvertrag deckelt bei 2px.",
+      "Don't weiche Schatten im Inhalt setzen; Unschärfe gehört allein der hängenden Tafel und der Ankunftskarte.",
+      "Don't Verläufe verwenden (Maskenblenden der Scroll-Leisten sind kein Farbverlauf).",
+      "Don't Lackrot auf etwas legen, das weder Hauptaktion noch laufender Zustand ist, und Bernstein auf etwas, das nicht die Auswahl ist.",
+      "Don't eine zweite Animation einführen: der Zufallszug ist der einzige Bewegungsmoment, Tastaturaktionen animieren nie.",
+      "Don't Versalien außerhalb von Spaltenköpfen, Klein-Labels und Knopfbeschriftungen verwenden — Zeilentitel und Sätze bleiben gemischt.",
+      "Don't die Deck-Liste zu Kacheln machen oder einer Zeile mehr Fläche geben, weil ihr Titel länger ist.",
+      "Don't Emoji als Icon oder Schmuck einsetzen, auch nicht die Emoji aus der Kategorie-Registry.",
+      "Don't Elemente wegen eines Filters entfernen, wenn ein annullierter Zustand dieselbe Information behält."
+    ]
+  }
+}

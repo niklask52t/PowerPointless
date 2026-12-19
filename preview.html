@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <title>PowerPointless — Folien-Kontaktbogen</title>
+  <link rel="stylesheet" href="assets/fonts/fonts.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* Entwickler-Werkzeug: zeigt Folien als Kontaktbogen zum Layout-Prüfen.
+       Aufruf:  preview.html              → alle Folien, halbe Größe
+                preview.html?deck=23      → nur Deck 23
+                preview.html?one=23:4     → eine Folie in Originalgröße      */
+    html, body { overflow: auto; background: #202024; }
+    .sheet { display: grid; grid-template-columns: repeat(2, 800px); width: 1600px; }
+    .cell { width: 800px; height: 450px; overflow: hidden; position: relative; outline: 1px solid #000; }
+    .cell .slide { transform: scale(0.5); transform-origin: top left; animation: none !important; }
+    .tag {
+      position: absolute; z-index: 50; top: 0; left: 0;
+      background: #ff00aa; color: #fff; font: 700 11px/1 monospace; padding: 4px 7px;
+    }
+    .single .slide { animation: none !important; transform: none; }
+  </style>
+</head>
+<body>
+  <div id="sheet" class="sheet"></div>
+
+  <!-- game.js erwartet die Spiel-DOM — hier unsichtbar nachgebaut -->
+  <script>
+    (() => {
+      const ids = ["board","presentation","end","home-stats","search-input","style-filter",
+        "cat-grid","tag-bar","tag-toggle","clear-filters","random-from-cat","pres-grid","board-empty",
+        "empty-reset","result-count","board-status","list-title","stage","slide",
+        "slide-counter","run-deck","progress-fill","prev-btn","next-btn","exit-btn","full-btn",
+        "again-btn","end-back-btn","end-list-btn","end-line","end-deck"];
+      const host = document.createElement("div");
+      host.style.display = "none";
+      ids.forEach((id) => {
+        const el = document.createElement(id === "search-input" ? "input" : "div");
+        el.id = id;
+        host.appendChild(el);
+      });
+      document.body.appendChild(host);
+    })();
+  </script>
+
+  <script src="data/meta.js"></script>
+  <script src="data/decks-classic.js"></script>
+  <script src="data/decks-pro.js"></script>
+  <script src="data/decks-chaos.js"></script>
+  <script src="data/decks-sharp.js"></script>
+  <script src="game.js"></script>
+
+  <script>
+    (() => {
+      const q = new URLSearchParams(location.search);
+      const sheet = document.getElementById("sheet");
+
+      const build = (d, s) => {
+        const pres = window.PRESENTATIONS[d];
+        const built = window.PPL.buildSlide(pres, s);
+        const slide = document.createElement("div");
+        slide.className = built.className;
+        if (built.accent) slide.style.setProperty("--accent-deck", built.accent);
+        slide.innerHTML = built.html;
+        return { pres, slide };
+      };
+
+      const one = q.get("one");
+      if (one) {
+        const [d, s] = one.split(":").map(Number);
+        sheet.className = "single";
+        sheet.style.gridTemplateColumns = "1600px";
+        sheet.appendChild(build(d, s).slide);
+        return;
+      }
+
+      const deck = q.get("deck");
+      const picks = [];
+      window.PRESENTATIONS.forEach((pres, d) => {
+        if (deck !== null && String(d) !== deck) return;
+        pres.slides.forEach((_, s) => picks.push([d, s]));
+      });
+
+      picks.forEach(([d, s]) => {
+        const { pres, slide } = build(d, s);
+        const cell = document.createElement("div");
+        cell.className = "cell";
+        cell.innerHTML = '<div class="tag">' + d + ":" + s + " " + pres.style + " " + pres.slides[s].type + "</div>";
+        cell.appendChild(slide);
+        sheet.appendChild(cell);
+      });
+    })();
+  </script>
+</body>
+</html>
